@@ -88,10 +88,21 @@ The main objective of HoneyPot-Defence is to demonstrate a defensive security ap
 
 ## 👨‍💻 Developer
 
-**Ghufran Shah**
+**Ghufran Ullah Shah**
 
 GitHub: [Ghufran-Shah313](https://github.com/Ghufran-Shah313)
 
 ---
 
 *Developed for educational and cybersecurity learning purposes. Test only in authorized environments.*
+
+## 📸 Project Screenshots
+
+### Main Dashboard
+![HoneyPot Dashboard](dashboard.png.png)
+
+### Login Page
+![Login Page](login.png.png)
+### Login & Dashboard Overview
+![Login and Dashboard](split-screen.png)
+
