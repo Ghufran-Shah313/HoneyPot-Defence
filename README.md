@@ -1,3 +1,4 @@
+![HoneyPot Defence Banner](honeypot_defence_banner.jpg)
 # 🛡️ HoneyPot-Defence
 
 ### Honeypot-Based Intrusion Detection & IP Blocking System
